@@ -1,14 +1,20 @@
+
+
 #!/bin/bash
 ################################
-# Author: Abhishek
+n # Author: Abhishek
 # Version: v1
 #
 #
-#
+#add the information changes made on my local machine such as author and version name 
+
 # This script will help users to communicate and retrieve information from GitHub
 # Usage:
 #   Please provide your github token and rest api to the script as input
-#
+# Add information as required and provide the update Author and Version information.
+
+# Author: Abhishek
+# Version: v1
 #
 ################################
 
@@ -46,3 +52,15 @@ else
 fi
 
 cat $TMPFILE
+
+
+
+
+# Author: Kiran
+# Version: v2      
+#   
+#   
+# 
+# This script will help users to communicate and retrieve information from GitHub
+# Usage:                          
+#   Please provide your github token and rest api to the script as input
